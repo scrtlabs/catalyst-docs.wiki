@@ -12,8 +12,8 @@ Your first strategy
 ## Testing
 Backtest your strategy
 
-## Next Steps
-What to do next?
+## Trading Strategies
+List of trading strategies you can implement
 
 ## Resources
 - [Whitepaper](http://www.enigma.co/enigma_catalyst.pdf)
