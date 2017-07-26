@@ -15,5 +15,8 @@ Backtest your strategy
 ## Trading Strategies
 List of trading strategies you can implement
 
+## Developer Notes
+* [[Update Poloniex data bundle|update-poloniex-data-bundle]]
+
 ## Resources
 - [Whitepaper](http://www.enigma.co/enigma_catalyst.pdf)
