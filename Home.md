@@ -20,3 +20,19 @@ List of trading strategies you can implement
 
 ## Resources
 - [Whitepaper](http://www.enigma.co/enigma_catalyst.pdf)
+
+## 3rd Party APIs
+Quantopian
+- https://www.quantopian.com/help
+
+Zipline
+- http://www.zipline.io/appendix.html
+
+Pandas
+- https://pandas.pydata.org/pandas-docs/stable/api.html
+
+Numpy
+- https://docs.scipy.org/doc/numpy/reference/
+
+Matplotlib
+- https://matplotlib.org/1.5.3/api/index.html
