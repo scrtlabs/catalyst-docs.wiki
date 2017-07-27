@@ -18,12 +18,27 @@ This package contains the compiler and set of system headers necessary for produ
 ## Installation Process 
 1. Open the Command Prompt 
 2. Update Anaconda packages 
-3. Install virtualenv with: conda install virtualenv
-4. Create a virtual environment for Catalyst that includes Anaconda’s system packages with: virtualenv --system-site-packages catalyst-venv
-5. Activate the virtual environment with: catalyst-venv\Scripts\activate
-6. Install Catalyst using pip: pip install enigma-catalyst
+
+    `conda update -all`
+3. Install virtualenv
+
+    `conda install virtualenv`
+4. Create a virtual environment for Catalyst that includes Anaconda’s system packages 
+
+    `virtualenv --system-site-packages catalyst-venv`
+5. Activate the virtual environment
+
+    `catalyst-venv\Scripts\activate`
+6. Install Catalyst using pip
+
+    `pip install enigma-catalyst`
 7. Test the installation:
-a. Download the [buy_and_hodl.py](https://github.com/enigmampc/catalyst/tree/master/catalyst/examples) trading example.
-b. In the command prompt, use cd to get into the folder where the previous file is located
-c. Type: catalyst ingest
-d. Type: catalyst run -f buy_and_hodl.py --start 2015-3-1 --end 2017-6-28 --capital-base 100000 -o bah.pickle
+
+    a. Download the [buy_and_hodl.py](https://github.com/enigmampc/catalyst/tree/master/catalyst/examples) trading example.
+
+    b. In the command prompt, use `cd` to get into the folder where the previous file is located
+
+        `catalyst ingest`
+        `catalyst run -f buy_and_hodl.py --start 2015-3-1 --end 2017-7-13 --capital-base 100000 -o bah.pickle`
+
+Any questions please reach out to @40gomez on Enigma’s slack group.
