@@ -16,6 +16,9 @@ Backtest your strategy
 ## Trading Strategies
 List of trading strategies you can implement
 
+## Utililties
+* [[Writing algorithm backtest results to a CSV file|Script-to-create-a-CSV-file-with-algorithm-backtest-results]]
+
 ## Developer Notes
 * [[Update Poloniex data bundle|Update-Poloniex-data-bundle-for-use-with-Catalyst-version-0.1.dev6]]
 
