@@ -3,6 +3,9 @@ This is the community-maintained wiki covering all sorts of information on [Enig
 
 Users signed in with GitHub can edit and add pages using the [browser](https://help.github.com/articles/editing-wiki-pages-via-the-online-interface/) or [locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally).
 
+## Introduction
+Catalyst is an algorithmic trading library for crypto-assets written in Python. [Read more...](Introduction)
+
 ## Installation
 * Linux/Mac OS install -> refer to Catalyst [README](https://github.com/enigmampc/catalyst/blob/master/README.rst)
 * [Windows 10 install](Catalyst-Installation-Instructions-for-Windows-10-Users)
