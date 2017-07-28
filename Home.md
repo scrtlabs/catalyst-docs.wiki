@@ -7,7 +7,7 @@ Users signed in with GitHub can edit and add pages using the [browser](https://h
 Catalyst is an algorithmic trading library for crypto-assets written in Python. [Read more...](Introduction)
 
 ## Installation
-* Linux/Mac OS install -> refer to Catalyst [README](https://github.com/enigmampc/catalyst/blob/master/README.rst)
+* [Linux/Mac OS install](Linux-Mac-OS-Installation)
 * [Windows 10 install](Catalyst-Installation-Instructions-for-Windows-10-Users)
 
 ## Getting Started
