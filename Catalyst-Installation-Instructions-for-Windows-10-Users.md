@@ -7,7 +7,7 @@
 To complete the installation, you’ll require Anaconda, a platform powered by Python. Pip does not work well for Windows because the standard pip package index site, PyPI, does not yet have Windows wheels for some packages, such as SciPy. Anaconda solves this problem because it includes a package and dependency manager.
 There are two Anaconda versions. Currently, **Catalyst is only compatible with the Python 2.7 version**. However, if you already have the Python 3.6 version of Anaconda installed in your system, you can install Catalyst by creating a Python 2.7 environment. For more information about this process, click [here](https://conda.io/docs/py2or3.html#create-a-python-2-7-environment).
 
-To download Anaconda (Python 2.7 version), click [here](https://www.continuum.io/downloads).
+To download Anaconda (Python 2.7 version), click [here](https://www.continuum.io/downloads#windows).
 
 In the installation process, select "Add Anaconda to my PATH environment variable". Otherwise, the “pip” and “conda” commands (used later in the process) won’t run in the command prompt. 
  
