@@ -41,6 +41,3 @@ Keep in mind that this project is still under active development, and is not rec
 Hello World,
 
 The Enigma Team
-
-.. |version status| image:: https://img.shields.io/pypi/pyversions/enigma-catalyst.svg
-   :target: https://pypi.python.org/pypi/enigma-catalyst
