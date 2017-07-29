@@ -11,7 +11,7 @@ Comment out L39 in catalyst/data/bundles/poloniex.py to disable 5-min data:
 ```
 cd ..
 pip uninstall enigma-catalyst
-pip install catalyst/
+sudo pip install catalyst/
 ```
 
 Note trailing ‘/’ in the line above to install Catalyst from local directory.
