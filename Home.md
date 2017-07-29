@@ -33,3 +33,14 @@ You can browse a list of strategies submitted by the community through the [Enig
 - [Pandas](https://pandas.pydata.org/pandas-docs/stable/api.html)
 - [Numpy](https://docs.scipy.org/doc/numpy/reference/)
 - [Matplotlib](https://matplotlib.org/1.5.3/api/index.html)
+
+## Disclaimer
+
+Keep in mind that this project is still under active development, and is not recommended for production use in its current state. We are deeply committed to improving the overall user experience, reliability, and feature-set offered by Catalyst. If you have any suggestions, feedback, or general improvements regarding any of these topics, please let us know!
+
+Hello World,
+
+The Enigma Team
+
+.. |version status| image:: https://img.shields.io/pypi/pyversions/enigma-catalyst.svg
+   :target: https://pypi.python.org/pypi/enigma-catalyst
