@@ -27,3 +27,40 @@ If you wish to run any examples or use matplotlib during development, it can be 
 ```
 
 **Note:** If you plan to use matplotlib and virtualenv on Mac OS X, see our later section for additional setup instructions.
+
+## Virtual Environments
+
+Here we will provide a brief tutorial for installing ``virtualenv`` and its basic usage.
+For more information regarding ``virtualenv``, please refer to this [virtualenv guide](http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/).
+
+The ``virtualenv`` command can be installed using:
+
+```
+    $ pip install virtualenv
+```
+
+To create a new virtual environment, choose a directory, e.g. ``/path/to/venv-dir``, where project-specific packages and files will be stored.  The environment is created by running:
+
+```
+    $ virtualenv /path/to/venv-dir
+```
+
+To enter an environment, run the ``bin/activate`` script located in ``/path/to/venv-dir`` using:
+
+```
+    $ source /path/to/venv-dir/bin/activate
+```
+
+Exiting an environment is accomplished using ``deactivate``, and removing it entirely is done by deleting ``/path/to/venv-dir``.
+
+### OS X + virtualenv + matplotlib
+
+A note about using matplotlib in virtual enviroments on OS X: it may be necessary to run
+
+```
+    echo "backend: TkAgg" > ~/.matplotlib/matplotlibrc
+```
+
+in order to override the default ``macosx`` backend for your system, which may not be accessible from inside the virtual environment.
+This will allow Catalyst to open matplotlib charts from within a virtual environment, which is useful for displaying the performance of your backtests.  To learn more about matplotlib backends, please refer to the
+[matplotlib backend documentation](https://matplotlib.org/faq/usage_faq.html#what-is-a-backend).
