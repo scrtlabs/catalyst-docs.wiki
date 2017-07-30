@@ -11,10 +11,10 @@ Comment out L39 in catalyst/data/bundles/poloniex.py to disable 5-min data:
 ```
 cd ..
 pip uninstall enigma-catalyst
-sudo pip install catalyst/
+pip install catalyst/
 ```
 
-Note trailing ‘/’ in the line above to install Catalyst from local directory.
+Note trailing ‘/’ in the line above to install Catalyst from local directory. Use 'sudo' above with pip if not installed within a virtual environment.
 
 Download Poloniex data and temporarily store it in /var/tmp/catalyst/data/poloniex/. This can take 20 or 30min the first time, and much less the next time around, as it will add to the last update on disk:
 
