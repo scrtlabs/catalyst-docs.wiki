@@ -29,9 +29,8 @@ If this is for your own use, you are done and you can run your algos with the la
 For distribution:
 
 ```
-cp -a ~/.catalyst/data/poloniex/<latest-date> poloniex-bundle
-tar cvf poloniex-bundle.tar poloniex-bundle
-rm -rf poloniex-bundle/
+cd ~/.catalyst/data/poloniex/<latest-date>
+tar cvf poloniex-bundle.tar *
 ```
 
-And upload poloniex-bundle.tar to Dropbox to make it available to all users.
+And upload poloniex-bundle.tar to Dropbox to make it available to all users. Remove the local .tar file when done.
