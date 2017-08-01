@@ -7,8 +7,8 @@ Up until Aug 1, 2017, there was only one main branch (master) where all the PR a
 If you cloned the Catalyst repository before Aug 1, 2017; follow these steps to sync back to the current branching structure:
 ```
 git branch -m master develop
-git branch -u upstream/develop develop
 git fetch origin
+git branch -u origin/develop develop
 git checkout -b master origin/master
 ```
 This is what the commands above accomplish:
