@@ -22,6 +22,7 @@ You can browse a list of strategies submitted by the community through the [Enig
 * [[Writing algorithm backtest results to a CSV file|Script-to-create-a-CSV-file-with-algorithm-backtest-results]]
 
 ## Developer Notes
+* [[Git Branching Structure|Git-Branching-Structure]]
 * [[Update Poloniex data bundle|Update-Poloniex-data-bundle-for-use-with-Catalyst-version-0.1.dev6]]
 
 ## Resources
