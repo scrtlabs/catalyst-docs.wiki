@@ -1,3 +1,6 @@
+[8/4/17] This is Work in Progress, currently will only work for one currency pair USDT_BTC and daily data, a few changes in the code are required to get it working with all pairs, which will pushed in the next few days.
+***
+
 
 This assumes that you have cloned the catalyst repository in the catalyst folder, and you start in its parent directory. Checkout the latest stable branch that ingests local files (as of 07/25/17):
 
