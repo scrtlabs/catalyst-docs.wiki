@@ -150,3 +150,11 @@ This project is currently in a pre-alpha state and has some limitations we'd lik
 
 - *Minimum Denomination:* The smallest tradable unit in Catalyst is equal to 1/1000th of a full coin. We plan to enable more granular increments, but have capped it at 1/1000th for the time being.
 - *Supported Assets:* Currently the Poloniex bundle comes prepopulated with data for all 90 registered trading pairs. However, due to limitations in how portfolios are currently modeled, we recommend sticking to ``USDT_*`` trading pairs. USDT is an independent currency listed on Poloniex whose price is pegged to the US dollar. Currently, this list includes: ``USDT_BTC``, ``USDT_DASH``, ``USDT_ETC``, ``USDT_ETH``, ``USDT_LTC``, ``USDT_NXT``, ``USDT_REP``, ``USDT_STR``, ``USDT_XMR``, ``USDT_XRP``, and ``USDT_ZEC``. We plan to add support for basing your portfolio in arbitrary currencies and provide native support for modeling ForEx trades in the near future!
+
+# Troubleshooting
+
+(Catalyst version 0.1.dev6) In some instances, while trying to run a trading algorithm, you may get the following error:
+```
+IndexError: index 0 is out of bounds for axis 1 with size 0
+```
+This means that a previous run failed to fetch the required benchmark data, and left an almost empty file that causes the system to fail. Try deleting the the folder `$HOME/.catalyst/data` and run the algo again. This has been documented in [issue #16](https://github.com/enigmampc/catalyst/issues/16), and we're working to resolve it in the next release
