@@ -17,9 +17,9 @@ This package contains the compiler and set of system headers necessary for produ
  
 ## Installation Process 
 1. Open the Command Prompt 
-2. Update Anaconda packages 
+2. Update Anaconda 
 
-    `conda update -all`
+    `conda update anaconda`
 3. Install virtualenv
 
     `conda install virtualenv`
