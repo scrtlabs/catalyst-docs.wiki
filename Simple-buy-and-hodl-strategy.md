@@ -3,9 +3,7 @@ Getting Started
 
 The following code implements a simple buy and hold algorithm. The full source can be found in ``catalyst/examples/buy_and_hodl.py``.
 
-```
-from catalyst.finance.slippage import VolumeShareSlippage
-
+```Python
 from catalyst.api import (
     order_target_value,
     symbol,
