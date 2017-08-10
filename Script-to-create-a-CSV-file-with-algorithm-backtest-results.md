@@ -3,7 +3,8 @@ Add this script to the analyze method to create and save a CSV file with the res
 The exact script that you need to use depends on the interface that you are using to run your trading algorithm, which could be the CLI or a Python Interpreter.
 
 **1. Script to use with CLI:**
-```Pyhton
+
+```Python
 def analyze(context=None, results=None):
     import sys
     import os
@@ -14,7 +15,7 @@ def analyze(context=None, results=None):
     results.to_csv(filename + '.csv')
 ```
 **2. Script to use with Python Interpreter:**
-```Pyhton
+```Python
 def analyze(context=None, results=None):
     import os
     from os.path import basename
