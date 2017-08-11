@@ -16,6 +16,7 @@ Catalyst is an algorithmic trading library for crypto-assets written in Python. 
 ## Getting Started
 * [Simple buy and hodl strategy](Simple-buy-and-hodl-strategy)
   * [Troubleshooting running trading algos](Simple-buy-and-hodl-strategy#troubleshooting)
+* [Running Catalyst in Jupyter Notebook](Running-Catalyst-in-Jupyter-Notebook)
 
 ## Trading Strategies
 You can browse a list of strategies submitted by the community through the [Enigma's web application](https://www.enigma.co/catalyst#/): open an account, learn from others and create your own!
