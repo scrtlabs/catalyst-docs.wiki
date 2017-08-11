@@ -1,6 +1,6 @@
-The Jupyter Notebook is a very powerful browser-based interface to a Python interpreter. As it is already the de-facto interface for most quantitative researchers, catalyst provides an easy way to run your algorithm inside the Notebook without requiring you to use the CLI.
+The [Jupyter Notebook](https://jupyter.org/) is a very powerful browser-based interface to a Python interpreter. As it is already the de-facto interface for most quantitative researchers, `catalyst` provides an easy way to run your algorithm inside the Notebook without requiring you to use the CLI.
 
-To use it you have to write your algorithm in a cell and let catalyst know that it is supposed to run this algorithm. This is done via the %%catalyst IPython magic command that is available after you import catalyst from within the IPython Notebook. This magic takes the same arguments as the command line interface. Thus to run the algorithm just supply the same parameters as the CLI but without the -f and -o arguments. We just have to execute the following cell after importing catalyst to register the magic.
+To use it you have to write your algorithm in a cell and let `catalyst` know that it is supposed to run this algorithm. This is done via the `%%catalyst` IPython magic command that is available after you import `catalyst` from within the Notebook. This magic takes the same arguments as the command line interface. Thus to run the algorithm just supply the same parameters as the CLI but without the -f and -o arguments. We just have to execute the following cell after importing `catalyst` to register the magic.
 
 
 ```python
