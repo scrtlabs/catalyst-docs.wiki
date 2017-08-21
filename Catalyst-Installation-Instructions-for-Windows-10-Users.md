@@ -4,7 +4,7 @@
 
 **1. Anaconda**
 
-To complete the installation, you’ll require Anaconda, a platform powered by Python. The reason is that Pip does not work well for Windows because the standard pip package index site, PyPI, does not yet have Windows wheels for some packages, such as SciPy. Anaconda solves this problem because it includes a package and dependency manager.
+To complete the installation, you’ll require Anaconda, a platform powered by Python. The reason is that Pip does not work well for Windows (the standard pip package index site, PyPI, does not yet have Windows wheels for some packages, such as SciPy). Anaconda solves this problem because it includes a package and dependency manager.
 There are two Anaconda versions. We recommend downloading and installing the Python 3.6 version. However, **Catalyst is only compatible with Python 2.7**. For this reason, you'll need to create a Python 2.7 virtual environment later in the process.
 
 To download Anaconda (Python 3.6 version), click [here](https://www.continuum.io/downloads#windows).
@@ -38,6 +38,6 @@ This package contains the compiler and set of system headers necessary for produ
 
        catalyst ingest
 
-       catalyst run -f buy_and_hodl.py --start 2015-3-1 --end 2017-7-13 --capital-base 100000 -o bah.pickle
+       catalyst run -f buy_and_hodl.py --start 2015-3-1 --end 2017-7-31 --capital-base 100000 -o bah.pickle
 
 Any questions please reach out to @40gomez on Enigma’s slack group.
