@@ -2,12 +2,12 @@
 
 ## Requirements
 
-**1. Anaconda (Python 2.7)**
+**1. Anaconda**
 
-To complete the installation, you’ll require Anaconda, a platform powered by Python. Pip does not work well for Windows because the standard pip package index site, PyPI, does not yet have Windows wheels for some packages, such as SciPy. Anaconda solves this problem because it includes a package and dependency manager.
-There are two Anaconda versions. Currently, **Catalyst is only compatible with the Python 2.7 version**. However, if you already have the Python 3.6 version of Anaconda installed in your system, you can install Catalyst by creating a Python 2.7 environment. For more information about this process, click [here](https://conda.io/docs/py2or3.html#create-a-python-2-7-environment).
+To complete the installation, you’ll require Anaconda, a platform powered by Python. The reason is that Pip does not work well for Windows because the standard pip package index site, PyPI, does not yet have Windows wheels for some packages, such as SciPy. Anaconda solves this problem because it includes a package and dependency manager.
+There are two Anaconda versions. We recommend downloading and installing the Python 3.6 version. However, **Catalyst is only compatible with Python 2.7**. For this reason, you'll need to create a Python 2.7 virtual environment later in the process.
 
-To download Anaconda (Python 2.7 version), click [here](https://www.continuum.io/downloads#windows).
+To download Anaconda (Python 3.6 version), click [here](https://www.continuum.io/downloads#windows).
 
 In the installation process, select "Add Anaconda to my PATH environment variable". Otherwise, the “pip” and “conda” commands (used later in the process) won’t run in the command prompt. 
  
@@ -19,20 +19,18 @@ This package contains the compiler and set of system headers necessary for produ
 1. Open the Command Prompt 
 2. Update Anaconda 
 
-    `conda update anaconda`
-3. Install virtualenv
+    `conda update conda`
 
-    `conda install virtualenv`
-4. Create a virtual environment for Catalyst that includes Anaconda’s system packages 
+3. Create a Python 2.7 virtual environment for Catalyst 
 
-    `virtualenv --system-site-packages catalyst-venv`
-5. Activate the virtual environment
+    `conda create -n catalyst-venv python=2.7 anaconda`
+4. Activate the virtual environment
 
-    `catalyst-venv\Scripts\activate`
-6. Install Catalyst using pip
+    `activate catalyst-venv`
+5. Install Catalyst using pip
 
     `pip install enigma-catalyst`
-7. Test the installation:
+6. Test the installation:
 
     a. Download the [buy_and_hodl.py](https://github.com/enigmampc/catalyst/tree/master/catalyst/examples) trading example.
 
