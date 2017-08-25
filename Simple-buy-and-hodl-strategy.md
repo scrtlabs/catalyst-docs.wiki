@@ -150,7 +150,16 @@ This project is currently in a pre-alpha state and has some limitations we'd lik
 - *Supported Assets:* Currently the Poloniex bundle comes prepopulated with data for all 90 registered trading pairs. However, due to limitations in how portfolios are currently modeled, we recommend sticking to ``USDT_*`` trading pairs. USDT is an independent currency listed on Poloniex whose price is pegged to the US dollar. Currently, this list includes: ``USDT_BTC``, ``USDT_DASH``, ``USDT_ETC``, ``USDT_ETH``, ``USDT_LTC``, ``USDT_NXT``, ``USDT_REP``, ``USDT_STR``, ``USDT_XMR``, ``USDT_XRP``, and ``USDT_ZEC``. We plan to add support for basing your portfolio in arbitrary currencies and provide native support for modeling ForEx trades in the near future!
 
 # Troubleshooting
+Some users have reported the following error when running an algo:
+```
+ImportError: No module named _tkinter, please install the python-tk package
+```
+Which can easily solved by running (in Ubuntu systems):
+```
+sudo apt install python-tk
+```
 
+# Troubleshooting archives
 (Catalyst version 0.1.dev6) In some instances, while trying to run a trading algorithm, you may get the following error:
 ```
 IndexError: index 0 is out of bounds for axis 1 with size 0
