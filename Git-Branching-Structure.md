@@ -2,7 +2,7 @@ If you want to contribute developing code to Catalyst, familiarize yourself with
 
 Up until Aug 1, 2017, there was only one main branch (master) where all the PR and branches were merged on to, which meant that master was typically out of sync with the most stable release. On Aug 1, 2017, a develop branch has been created with the most recent commits, and master is pointing to 0.1.dev6
 
- ![](https://www.dropbox.com/s/1iskxg2mmat9yfa/git-branching-structure.jpg?dl=1)
+ ![](http://nvie.com/img/git-model@2x.png)
 
 If you cloned the Catalyst repository before Aug 1, 2017; follow these steps to sync back to the current branching structure:
 ```
