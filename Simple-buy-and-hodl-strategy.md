@@ -132,7 +132,7 @@ line, run:
 
 ```
     $ catalyst ingest
-    $ catalyst run -f buy_and_hodl.py --start 2015-3-1 --end 2017-6-28 --capital-base 100000 -o bah.pickle
+    $ catalyst run -f buy_and_hodl.py --start 2015-3-2 --end 2017-6-28 --capital-base 100000 -o bah.pickle
 ```
 
 This will download the crypto-asset price data from a Poloniex bundle
