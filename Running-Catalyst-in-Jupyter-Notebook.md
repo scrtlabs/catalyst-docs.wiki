@@ -20,7 +20,7 @@ Note below that we do not have to specify an input file (-f) since the magic wil
 
 
 ```python
-%%catalyst --start 2015-3-1 --end 2017-6-28 --capital-base 100000
+%%catalyst --start 2015-3-2 --end 2017-6-28 --capital-base 100000
 
 from catalyst.finance.slippage import VolumeShareSlippage
 
