@@ -75,8 +75,9 @@ There is no special convention to follow when writing an
 algorithm for live trading. The same algorithm should work in
 backtest and live execution mode without modification.
 
-What differs are the arguments provided to the catalyst client or
-`run_algorithm()` interface. Here is example:
+What differs are the arguments provided to the catalyst client.
+
+Here is example using the `run_algorithm()` interface:
 
 ```python
 run_algorithm(
@@ -89,6 +90,11 @@ run_algorithm(
     base_currency='btc',
     live_graph=True
 )
+```
+
+Here is an example using the CLI:
+```
+catalyst run --algofile catalyst/examples/buy_low_sell_high.py --live --exchange-name bitfinex --algo-namespace my_algo_trading_xrp --base-currency btc --live-graph
 ```
 
 Here is the breakdown of the new arguments:
