@@ -86,7 +86,8 @@ run_algorithm(
     exchange_name='bitfinex',
     live=True,
     algo_namespace='my_algo_trading_xrp',
-    base_currency='btc'
+    base_currency='btc',
+    live_graph=True
 )
 ```
 
@@ -99,6 +100,8 @@ Here is the breakdown of the new arguments:
 * base_currency: The base currency used to calculate the
     statistics of your algorithm. Currently, the base currency of all
     trading pairs of your algorithm must match this value.
+* live_graph: Displays a interactive graph of some of the algorithm key performance indicators.
+    Do not enable in headless mode. KPIs are still being collected in cvs files for later use.
 
 Here is a complete algorithm for reference:
 [Buy Low and Sell High](https://github.com/enigmampc/catalyst/blob/master/catalyst/examples/buy_low_sell_high.py)
