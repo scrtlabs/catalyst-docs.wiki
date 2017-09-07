@@ -36,8 +36,11 @@ its "auth.json" file will create the directory structure but result
 in an error.
 
 <h3>Currency Symbols</h3>
+
+NOTE: This feature is only available in live trading mode. For backtesting, see [Currency pairs available](Currency-pairs-available).
+
 Catalyst introduces a universal convention to reference
-trading pairs and individual currencies (NOTE: This feature is only available in live trading mode. For trading pairs available for backtesting see [this list](Currency-pairs-available)). This
+trading pairs and individual currencies. This
 is required to ensure that the `symbol()` api predictably
 returns the correct asset regardless of the targeted exchange.
 
