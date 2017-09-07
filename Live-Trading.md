@@ -37,7 +37,7 @@ in an error.
 
 <h3>Currency Symbols</h3>
 Catalyst introduces a universal convention to reference
-trading pairs and individual currencies. This
+trading pairs and individual currencies (NOTE: This feature is only available in live trading mode. For trading pairs available for backtesting see [this list](Currency-pairs-available)). This
 is required to ensure that the `symbol()` api predictably
 returns the correct asset regardless of the targeted exchange.
 
