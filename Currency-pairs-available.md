@@ -1,9 +1,9 @@
 For backtesting, the price data is sourced from Poloniex, and thus the currency pairs available correspond to those available on the Poloniex exchange, which totals to 95 currency pairs at the time of this writing (Sept. 2017). See the table below for the full list.
 
 For live trading, Catalyst introduces a universal convention to reference
-trading pairs and individual currencies consistently across exchanges, as explained in the [Currency Symbols](Live-Trading#Currency-Symbols) section of the Live Trading page. See below for the trading pairs available in the supported exchanges.
+trading pairs and individual currencies consistently across exchanges, as explained in the [Currency Symbols](Live-Trading#Currency-Symbols) section of the Live Trading page. 
 
-Currency Pairs available for backtesting (Poloniex):
+### Currency Pairs available for backtesting (Poloniex):
 <table border=0 cellpadding=0 cellspacing=0 width=348 style='border-collapse:
  collapse;table-layout:fixed;width:260pt' xmlns="http://www.w3.org/1999/xhtml">
  <col width=87 span=4 style='width:65pt'>
@@ -515,3 +515,4 @@ Currency Pairs available for backtesting (Poloniex):
   <td class=xl65 style='overflow:hidden;padding-bottom:2px;padding-top:2px'></td>
  </tr>
 </table>
+
