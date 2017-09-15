@@ -1,5 +1,5 @@
 # Script to create a CSV file with algorithm backtest results
-Use this script to save the price and volume data of one token in a CSV file, which will be saved in the same location and with the same name as your Python file. To get custom data, simply modify the asset's symbol and the dates. Run this script directly from your development environment. 
+Use this script to save the price and volume data of one token in a CSV file, which will be saved in the same location and with the same name as your Python file. To get custom data, simply modify the asset's symbol and the dates. Run this script directly from your development environment: `python scriptname.py`, where the contents of 'scriptname.py' are as follows: 
 
 ```Python
 from catalyst.api import record, symbol, symbols
