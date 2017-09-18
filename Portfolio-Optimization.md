@@ -106,6 +106,6 @@ import pytz
 start = datetime(2017, 1, 1, 0, 0, 0, 0, pytz.utc)
 end = datetime(2017, 8, 16, 0, 0, 0, 0, pytz.utc) 
 results = catalyst.run_algorithm(start=start, end=end, initialize=initialize, 
-                                 capital_base=100000000, handle_data=handle_data, 
+                                 capital_base=100000, handle_data=handle_data, 
                                  bundle='poloniex', analyze=analyze)
 ```
