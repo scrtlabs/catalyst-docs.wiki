@@ -24,6 +24,7 @@ Catalyst is an algorithmic trading library for crypto-assets written in Python. 
 You can browse a list of strategies submitted by the community through the [Enigma's web application](https://www.enigma.co/catalyst#/): open an account, learn from others and create your own!
 
 ## Utilities
+* [[Currency Pairs available|Currency-pairs-available]]
 * [[Writing algorithm backtest results to a CSV file|Script-to-create-a-CSV-file-with-algorithm-backtest-results]]
 * [[Extracting market data|Script to extract market data (price and volume) from one cryptocurrency]]
 
