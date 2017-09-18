@@ -1,4 +1,3 @@
-# Script to create a CSV file with algorithm backtest results
 Add this script to the analyze method to create and save a CSV file with the results form the trading algorithm. This file will include the default parameters of the results DataFrame plus any recorded variables and will be saved in the same location where your trading algorithm is saved.
 The exact script that you need to use depends on the interface that you are using to run your trading algorithm, which could be the CLI or a Python Interpreter.
 
