@@ -28,6 +28,9 @@ You can browse a list of strategies submitted by the community through the [Enig
 * [[Writing algorithm backtest results to a CSV file|Script-to-create-a-CSV-file-with-algorithm-backtest-results]]
 * [[Extracting market data|Script to extract market data (price and volume) from one cryptocurrency]]
 
+## Version Change Log
+* [[Version Change Log|Version-Change-Log]]
+
 ## Developer Notes
 * [[Git Branching Structure|Git-Branching-Structure]]
 * [[Update Poloniex data bundle|Update-Poloniex-data-bundle-for-use-with-Catalyst]]
