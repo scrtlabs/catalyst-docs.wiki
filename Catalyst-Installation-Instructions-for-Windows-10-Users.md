@@ -1,5 +1,3 @@
-# Installation Instructions for Windows 10 Users
-
 ## Requirements
 
 **1. Anaconda**
