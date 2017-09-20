@@ -8,6 +8,6 @@
 * Fix issue with 1/1000 scaling issue of prices in bundle
 
 **Version 0.1.dev8** (2017-08-18)
-* Fix [[issue #27]](https://github.com/enigmampc/catalyst/issues/27) in the creating of bundles
+* Fix [issue #27](https://github.com/enigmampc/catalyst/issues/27) in the creating of bundles
 
 **Version 0.1.dev6** (2017-07-13)
