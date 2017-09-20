@@ -1,3 +1,7 @@
+**Version 0.2.dev3** (2017-09-20)
+* 1-minute resolution OHLCV data bundle for backtesting from Poloniex exchange
+* Implementation of trading of fractional crypto assets (i.e. 0.01 BTC)
+
 **Version 0.2.dev2** (2017-09-07)
 * Fix path issue
 
