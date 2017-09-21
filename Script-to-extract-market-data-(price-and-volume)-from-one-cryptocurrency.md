@@ -55,7 +55,7 @@ def handle_data(context, data):
     # Variables to record for a given asset: price and volume
     # Other options include 'open', 'high', 'open', 'close'
     # Please note that 'price' equals 'close'
-    date   = context.blotter.current_dt
+    date   = context.blotter.current_dt     # current time for each iteration in the simulation
     price  = data[context.asset].price
     volume = data[context.asset].volume
     # Writes one line to CSV on each iteration with the chosen variables    
