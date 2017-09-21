@@ -30,15 +30,11 @@ This package contains the compiler and set of system headers necessary for produ
 
     `activate catalyst-venv`
 
+Remember to always do this step and activate the environment when you start a new session before running your script (that is every time you open a terminal for example, not every time you run your script).
+
 6. Test the installation:
 
-    a. Download the [buy_and_hodl.py](https://github.com/enigmampc/catalyst/tree/master/catalyst/examples) trading example.
+    Now that you have installed Catalyst, you can [run your first trading algorithm](Simple-buy-and-hodl-strategy)!
 
-    b. In the command prompt, use `cd` to get into the folder where the previous file is located and type the following:
-```
-       catalyst ingest
-       catalyst run -f buy_and_hodl.py --start 2015-3-2 --end 2017-7-31 --capital-base 100000 -o bah.pickle
-```
-Remember to always activate the environment _(Step 5)_ when you start a new session before running your script (that is every time you open a terminal for example, not every time you run your script).
 
 Any questions please reach out to @40gomez on Enigma’s slack group.
