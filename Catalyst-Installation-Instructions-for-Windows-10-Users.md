@@ -21,15 +21,15 @@ This package contains the compiler and set of system headers necessary for produ
 
     `conda update conda`
 
-3. Create a Python 2.7 virtual environment for Catalyst 
+3. Download the file: [python2.7-environment.yml](https://github.com/enigmampc/catalyst/blob/master/etc/python2.7-environment.yml)
+   * _To download, simply click on the 'Raw' button and save the file locally to a folder you can remember._
 
-    `conda create -n catalyst-venv python=2.7 anaconda`
-4. Activate the virtual environment
+4. Open Terminal and enter [`cd/dir`] into the directory where you saved the `python2.7-environment.yml` file
+
+5. Activate the virtual environment
 
     `activate catalyst-venv`
-5. Install Catalyst using pip
 
-    `pip install enigma-catalyst`
 6. Test the installation:
 
     a. Download the [buy_and_hodl.py](https://github.com/enigmampc/catalyst/tree/master/catalyst/examples) trading example.
@@ -38,6 +38,8 @@ This package contains the compiler and set of system headers necessary for produ
 
        catalyst ingest
 
-       catalyst run -f buy_and_hodl.py --start 2015-3-2 --end 2017-7-31 --capital-base 100000 -o bah.pickle
+       catalyst run -f buy_and_hodl.py --start 2015-3-2 --end 2017-7-31 --capital-base 100000 -o bah.pickle'
+
+Remember to always activate the environment _(Step 5)_ when you start a new session before running your script (that is every time you open a terminal for example, not every time you run your script).
 
 Any questions please reach out to @40gomez on Enigma’s slack group.
