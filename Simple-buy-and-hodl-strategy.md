@@ -15,7 +15,7 @@ This is the actual command that will run the algorithm that you specify after th
 
 This command will run the trading algorithm in the specified time range and plot the resulting performance using the matplotlib library.
 
-You can find other examples in the [catalyst/examples]((https://github.com/enigmampc/catalyst/blob/master/catalyst/examples) directory.
+You can find other examples in the [catalyst/examples](https://github.com/enigmampc/catalyst/blob/master/catalyst/examples) directory.
 
 
 ***
