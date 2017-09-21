@@ -7,19 +7,17 @@ def initialize(context):
     # Portfolio assets list
     context.asset = symbol('USDT_BTC') # Bitcoin
                         
-
 def handle_data(context, data):
-
+    # Variables to record for a given asset: price and volume
     price = data[context.asset].price
     volume = data[context.asset].volume
-    
     record(price=price, volume=volume)
     
 def analyze(context=None, results=None):
     import os
     from os.path import basename
     
-    # Form DataFrame with Price and Volume only
+    # Generate DataFrame with Price and Volume only
     data = results[['price','volume']]
     
     # Save results in CSV file
