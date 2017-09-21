@@ -1,11 +1,13 @@
 **Version 0.2.dev4** (2017-09-20)
 * Fixes bug in the pricing resolution of 1-minute data, now set to 8 decimal places. Pricing resolution of daily data remains set to 9 decimal places.
+* The current data bundle takes 340MB compressed for download, and 460MB uncompressed on disk for Catalyst to use.
 
 **Version 0.2.dev3** (2017-09-20)
 * 1-minute resolution OHLCV data bundle for backtesting from Poloniex exchange
 * Implementation of trading of fractional crypto assets (i.e. 0.01 BTC)
 * Minimum trade size of a coin can be configured on a per-coin basis, defaults to 0.00000001 in backtesting (most exchanges set the minimum trade to larger amounts, which will impact live trading)
 * Increased pricing resolution from 3 to 9 decimal places
+* The current data bundle takes 40MB compressed for download, and 99MB uncompressed on disk for Catalyst to use.
 
 **Version 0.2.dev2** (2017-09-07)
 * Fix path issue
