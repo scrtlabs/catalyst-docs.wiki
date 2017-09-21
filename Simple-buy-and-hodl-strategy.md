@@ -1,6 +1,27 @@
 Getting Started
 ===============
 
+1. Download the file: [buy_and_hodl.py](https://github.com/enigmampc/catalyst/blob/master/catalyst/examples/buy_and_hodl.py) trading example, or copy the text from the code snippet below.
+2. Open a terminal and enter the directory, [using `cd or dir`], where you saved the downloaded file `buy_and_hodl.py`.
+3. Once inside the terminal and in the right folder type the following: 
+
+```
+catalyst ingest
+```
+The command above fetches historical pricing data from the Enigma servers and stores it on your local hard drive to make it available for Catalyst for backtesting simulations. You only have to run this command once, or any time you want to update this dataset (it gets updated nighlty on the Enigma servers).
+
+```
+catalyst run -f buy_and_hodl.py --start 2015-3-2 --end 2017-7-31 --capital-base 100000 -o bah.pickle
+```
+This is the actual command that will run the algorithm that you specify after the `-f` flag. For backtesting, it's mandatory that you specify a `--start` and `--end` dates to set the period of time for which the simulation will run, and your starting capital with `--capital-base`. The last parameter is optional and sets an output file where a set of performance indicators for your algorithm will be stored for further analysis.
+
+This command will run the trading algorithm in the specified time range and plot the resulting performance using the matplotlib library.
+
+You can find other examples in the [catalyst/examples]((https://github.com/enigmampc/catalyst/blob/master/catalyst/examples) directory.
+
+
+***
+
 The following code implements a simple buy and hold algorithm. The full source can be found in ``catalyst/examples/buy_and_hodl.py``.
 
 ```Python
@@ -126,28 +147,6 @@ def analyze(context=None, results=None):
     plt.show()
 
 ```
-
-You can then run this algorithm using the Catalyst CLI. From the command
-line, run:
-
-```
-    $ catalyst ingest
-    $ catalyst run -f buy_and_hodl.py --start 2015-3-2 --end 2017-6-28 --capital-base 100000 -o bah.pickle
-```
-
-This will download the crypto-asset price data from a Poloniex bundle
-curated by Enigma in the specified time range and stream it through
-the algorithm and plot the resulting performance using matplotlib.
-
-You can find other examples in the ``catalyst/examples`` directory.
-
-Limitations
------------
-
-This project is currently in a pre-alpha state and has some limitations we'd like to address:
-
-- *Minimum Denomination:* The smallest tradable unit in Catalyst is equal to 1/1000th of a full coin. We plan to enable more granular increments, but have capped it at 1/1000th for the time being.
-- *Supported Assets:* Currently the Poloniex bundle comes prepopulated with data for all 90 registered trading pairs. However, due to limitations in how portfolios are currently modeled, we recommend sticking to ``USDT_*`` trading pairs. USDT is an independent currency listed on Poloniex whose price is pegged to the US dollar. Currently, this list includes: ``USDT_BTC``, ``USDT_DASH``, ``USDT_ETC``, ``USDT_ETH``, ``USDT_LTC``, ``USDT_NXT``, ``USDT_REP``, ``USDT_STR``, ``USDT_XMR``, ``USDT_XRP``, and ``USDT_ZEC``. We plan to add support for basing your portfolio in arbitrary currencies and provide native support for modeling ForEx trades in the near future!
 
 # Troubleshooting
 Some users have reported the following error when running an algo:
