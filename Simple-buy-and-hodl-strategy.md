@@ -1,5 +1,3 @@
-Getting Started
-===============
 
 1. Download the file: [buy_and_hodl.py](https://github.com/enigmampc/catalyst/blob/master/catalyst/examples/buy_and_hodl.py) trading example, or copy the text from the code snippet below.
 2. Open a terminal and enter the directory, [using `cd or dir`], where you saved the downloaded file `buy_and_hodl.py`.
