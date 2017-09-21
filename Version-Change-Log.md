@@ -1,6 +1,11 @@
+**Version 0.2.dev4** (2017-09-20)
+* Fixes bug in the pricing resolution of 1-minute data, now set to 9 decimal places like daily data
+
 **Version 0.2.dev3** (2017-09-20)
 * 1-minute resolution OHLCV data bundle for backtesting from Poloniex exchange
 * Implementation of trading of fractional crypto assets (i.e. 0.01 BTC)
+* Minimum trade size of a coin can be configured on a per-coin basis, defaults to 0.00000001 in backtesting (most exchanges set the minimum trade to larger amounts, which will impact live trading)
+* Increased pricing resolution from 3 to 9 decimal places
 
 **Version 0.2.dev2** (2017-09-07)
 * Fix path issue
