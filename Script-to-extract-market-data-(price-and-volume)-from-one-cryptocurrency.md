@@ -66,9 +66,8 @@ def analyze(context=None, results=None):
    # Close open file properly at the end
     context.csvfile.close()
     
-import catalyst
+import catalyst, pytz
 from datetime import datetime
-import pytz
 
 # Bitcoin data is available from 2015-3-2. Dates vary for other tokens.    
 start = datetime(2017, 7, 30, 0, 0, 0, 0, pytz.utc)
