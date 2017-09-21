@@ -58,6 +58,7 @@ def handle_data(context, data):
     date   = context.blotter.current_dt     # current time in each iteration
     price  = data[context.asset].price
     volume = data[context.asset].volume
+
     # Writes one line to CSV on each iteration with the chosen variables    
     context.csvwriter.writerow([date,price,volume])
     
