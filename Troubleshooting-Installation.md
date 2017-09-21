@@ -10,7 +10,20 @@ python -m pip install --upgrade pip
 ```
 
 ---
+**Issue**: Package enigma-catalyst cannot still be found, even after upgrading pip (see above), with an error similar to:
+```
+Downloading/unpacking enigma-catalyst
+Could not find a version that satisfies the requirement enigma-catalyst (from versions: 0.1.dev9, 0.2.dev2, 0.1.dev4, 0.1.dev5, 0.1.dev3, 0.2.dev1, 0.1.dev8, 0.1.dev6)
+Cleaning up...
+No distributions matching the version for enigma-catalyst
+```
 
+***Solution***: In some systems (this error has been reported in Ubuntu), pip is configured to only find stable versions by default. Since Catalyst is in alpha version, pip cannot find a matching version that satisfies the installation requirements. The solution is to include the `--pre` flag to include pre-release and development versions:
+```
+pip install --pre enigma-catalyst
+```
+
+---
 **Issue**: Package enigma-catalyst fails to install because of outdated setuptools
 
 ***Solution***: Upgrade to the most up-to-date setuptools package by running: 
