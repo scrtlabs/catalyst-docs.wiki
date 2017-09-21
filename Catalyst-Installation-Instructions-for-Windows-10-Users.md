@@ -30,7 +30,7 @@ This package contains the compiler and set of system headers necessary for produ
 
     `activate catalyst-venv`
 
-Remember to always do this step and activate the environment when you start a new session before running your script (that is every time you open a terminal for example, not every time you run your script).
+*Remember to always do this step and activate the environment when you start a new session before running your script (that is every time you open a terminal for example, not every time you run your script).*
 
 6. Test the installation:
 
