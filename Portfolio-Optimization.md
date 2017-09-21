@@ -102,7 +102,7 @@ import catalyst
 from datetime import datetime
 import pytz
 
-# Bitcoin data is available from 2015-2-21. Dates vary for other tokens.    
+# Bitcoin data is available from 2015-3-2. Dates vary for other tokens.    
 start = datetime(2017, 1, 1, 0, 0, 0, 0, pytz.utc)
 end = datetime(2017, 8, 16, 0, 0, 0, 0, pytz.utc) 
 results = catalyst.run_algorithm(start=start, end=end, initialize=initialize, 
