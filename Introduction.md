@@ -17,4 +17,4 @@ Our primary contributions include the:
 The full list of features implemented over time can be found on our [ChangeLog](Version-change-log).
 
 Interested in getting involved?
-[Join us on Slack!](https://join.slack.com/enigmacatalyst/shared_invite/MTkzMjQ0MTg1NTczLTE0OTY3MjE3MDEtZGZmMTI5YzI3ZA) and look for the #dev channel.
+[Join us on Slack!](https://join.slack.com/enigmacatalyst/shared_invite/MTkzMjQ0MTg1NTczLTE0OTY3MjE3MDEtZGZmMTI5YzI3ZA) and look for the *#dev* channel.
