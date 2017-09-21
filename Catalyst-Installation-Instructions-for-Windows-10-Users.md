@@ -30,11 +30,11 @@ This package contains the compiler and set of system headers necessary for produ
 
     `activate catalyst-venv`
 
-*Remember to always do this step and activate the environment when you start a new session before running your script (that is every time you open a terminal for example, not every time you run your script).*
+   *Remember to always do this step and activate the environment when you start a new session before running your script (that is every time you open a terminal for example, not every time you run your script).*
 
 6. Test the installation:
 
-    Now that you have installed Catalyst, you can [run your first trading algorithm](Simple-buy-and-hodl-strategy)!
+   Now that you have installed Catalyst, you can [run your first trading algorithm](Simple-buy-and-hodl-strategy)!
 
 
 Any questions please reach out to @40gomez on Enigma’s slack group.
