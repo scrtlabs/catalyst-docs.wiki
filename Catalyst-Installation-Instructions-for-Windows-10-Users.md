@@ -1,4 +1,4 @@
-This provides Windows specific instructions, that you may use for troubleshooting. We recommend you start with the more generic [Installation for Linux, MacOS and Windows using Conda](Catalyst-Installation-For-Linux,-MacOS,-and-Windows-platforms-(Conda).
+This provides Windows specific instructions, that you may use for troubleshooting. We recommend you start with the more generic [Installation for Linux, MacOS and Windows using Conda](Catalyst-Installation-For-Linux,-MacOS,-and-Windows-platforms-(Conda)).
 
 ## Requirements
 
