@@ -1,4 +1,4 @@
-Use this code to perform execute a portfolio optimization model. This code will select the portfolio with the maximum Sharpe Ratio. The parameters are set to use 180 days of historical data and rebalance every 30 days.
+Use this code to execute a portfolio optimization model. This code will select the portfolio with the maximum Sharpe Ratio. The parameters are set to use 180 days of historical data and rebalance every 30 days.
 
 ```Python
 from __future__ import division
