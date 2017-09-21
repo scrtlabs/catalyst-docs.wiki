@@ -25,11 +25,4 @@ To install catalyst you will first need to download and install Miniconda on you
 
 ### Test Catalyst Installation:
 
-1. Download file: [buy_and_hodl.py](https://github.com/enigmampc/catalyst/blob/master/catalyst/examples/buy_and_hodl.py) trading example.
-2. Again open a terminal enter the directory, [using `cd or dir`], where you saved the downloaded file.
-3. Once inside the terminal and correct directory type the following. One line at a time. 
-
-~~~~
-catalyst ingest
-catalyst run -f buy_and_hodl.py --start 2015-3-2 --end 2017-7-31 --capital-base 100000 -o bah.pickle
-~~~~
+Now that you have installed Catalyst, you can [run your first trading algorithm](Simple-buy-and-hodl-strategy)!
