@@ -15,7 +15,7 @@ To install catalyst you will first need to download and install Miniconda on you
 
 ### Catalyst Installation:
 1. Download file: [python2.7-environment.yml](https://github.com/enigmampc/catalyst/blob/master/etc/python2.7-environment.yml)
-   * _To download simple copy the raw file and save it localy to a folder you can remember._
+   * _To download, simply click on the 'Raw' button and save the file locally to a folder you can remember._
 2. Open Terminal and enter [`cd/dir`] into the directory where you save the `python2.7-environment.yml` file
 3. Inside Terminal:
    * `conda env create -f python2.7-environment.yml` _<-- Can take about 5-10 minutes to install_
