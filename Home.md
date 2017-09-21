@@ -16,7 +16,7 @@ Catalyst is an algorithmic trading library for crypto-assets written in Python. 
 * [Windows 10 Install](Catalyst-Installation-Instructions-for-Windows-10-Users)
 * [Troubleshooting Installation](Troubleshooting-Installation)
 
-## Getting Started
+## Running your first trading algorithm
 * [Simple buy and hold strategy](Simple-buy-and-hodl-strategy)
   * [Troubleshooting running trading algos](Simple-buy-and-hodl-strategy#troubleshooting)
 * [Running Catalyst in Jupyter Notebook](Running-Catalyst-in-Jupyter-Notebook)
