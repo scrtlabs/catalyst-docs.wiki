@@ -20,7 +20,7 @@ You can find other examples in the [catalyst/examples](https://github.com/enigma
 
 ***
 
-The following code implements a simple buy and hold algorithm. The full source can be found in ``catalyst/examples/buy_and_hodl.py``.
+The following code implements a simple buy and hold algorithm. The full source can be found in [catalyst/examples/buy_and_hodl.py](https://github.com/enigmampc/catalyst/blob/master/catalyst/examples/buy_and_hodl.py).
 
 ```Python
 from catalyst.api import (
