@@ -1,5 +1,5 @@
 **Version 0.2.dev4** (2017-09-20)
-* Fixes bug in the pricing resolution of 1-minute data, now set to 9 decimal places like daily data
+* Fixes bug in the pricing resolution of 1-minute data, now set to 8 decimal places. Pricing resolution of daily data remains set to 9 decimal places.
 
 **Version 0.2.dev3** (2017-09-20)
 * 1-minute resolution OHLCV data bundle for backtesting from Poloniex exchange
