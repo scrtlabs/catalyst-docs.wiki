@@ -7,6 +7,7 @@ Users signed in with GitHub can edit and add pages using the [browser](https://h
 Catalyst is an algorithmic trading library for crypto-assets written in Python. [Read more...](Introduction)
 
 ## Installation
+* [Getting Started](Getting-Started) <- New to Catalyst? New to algotrading? START HERE!
 * [Linux/Mac OS install](Linux-Mac-OS-Installation)
   * [Dependencies](Linux-Mac-OS-Installation#dependencies)
   * [Virtual Environments](Linux-Mac-OS-Installation#virtual-environments)
