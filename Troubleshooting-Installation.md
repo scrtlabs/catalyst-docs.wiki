@@ -42,7 +42,7 @@ pip install -r requirements.txt
 
 **Issue**: Installation fails with error: `fatal error: Python.h: No such file or directory`
 
-***Solution***: Some systems (this issue has been reported in Ubuntu) require `python-dev` for the proper build and installation of package dependencies. The solution is to install the python-dev, which is independent of the virtual environment. In Ubuntu, you would need to run:
+***Solution***: Some systems (this issue has been reported in Ubuntu) require `python-dev` for the proper build and installation of package dependencies. The solution is to install python-dev, which is independent of the virtual environment. In Ubuntu, you would need to run:
 ```
 sudo apt-get install python-dev
 ```
