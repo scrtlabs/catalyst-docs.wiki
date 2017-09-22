@@ -28,7 +28,7 @@ This package contains the compiler and set of system headers necessary for produ
 
 5. Activate the virtual environment
 
-    `activate catalyst-venv`
+    `activate catalyst`
 
    *Remember to always do this step and activate the environment when you start a new session before running your script (that is every time you open a terminal for example, not every time you run your script).*
 
