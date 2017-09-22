@@ -18,8 +18,8 @@ To install catalyst you will first need to download and install Miniconda on you
    * _To download, simply click on the 'Raw' button and save the file locally to a folder you can remember._
 2. Open Terminal and enter [`cd/dir`] into the directory where you save the `python2.7-environment.yml` file
 3. Inside Terminal:
-   * Install using `.yml` file:
-      * `conda env create -f python2.7-environment.yml` _<-- Can take about 5-10 minutes to install_
+   * Install using `.yml` file. _Thisan take about 5-10 minutes to install_
+      * `conda env create -f python2.7-environment.yml`
       * _Windows:_ `activate catalyst`
       * _Linux or MacOS:_ `source activate catalyst`
    * __Skip this if installation worked__ [`python2.7-environment.yml`]. If not follow step by step installation.
