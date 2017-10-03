@@ -1,3 +1,6 @@
+**Version 0.2.dev5** (2017-10-03)
+* Fixes bug in data.history function that was formatting 'volume' data as integers, now they are returned as floats with up to 9 decimals of precision. Data bundles redone.
+
 **Version 0.2.dev4** (2017-09-20)
 * Fixes bug in the pricing resolution of 1-minute data, now set to 8 decimal places. Pricing resolution of daily data remains set to 9 decimal places.
 * The current data bundle takes 340MB compressed for download, and 460MB uncompressed on disk for Catalyst to use.
