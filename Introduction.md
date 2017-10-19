@@ -5,7 +5,7 @@ Please visit [enigma.co](http://enigma.co) to learn about Catalyst, or refer to 
 
 Catalyst builds on top of the well-established [Zipline](https://github.com/quantopian/zipline) project.
 We did our best to minimize structural changes to the general API to maximize compatibility with existing trading algorithms, developer knowledge, and tutorials.
-For now, please refer to the [Zipline API Docs](http://zipline.io) as a general reference and bring any other questions you have to our #dev channel on [Slack](https://join.slack.com/enigmacatalyst/shared_invite/MTkzMjQ0MTg1NTczLTE0OTY3MjE3MDEtZGZmMTI5YzI3ZA).
+For now, please refer to the [Zipline API Docs](http://zipline.io) as a general reference and bring any other questions you have to our #dev channel on [Slack](https://join.slack.com/enigmacatalyst/shared_invite/MTkzMjQ0MTg1NTczLTE0OTY3MjE3MDEtZGZmMTI5YzI3ZA) (as of Sept 2017, new Slack sign ups are currently closed. Join us on [Discord](https://discord.gg/SJK32GY) where we have a #catalyst_dev channel, as well) .
 
 Our primary contributions include the:
 
