@@ -26,7 +26,6 @@ To install catalyst you will first need to download and install Miniconda on you
       * `conda create --name catalyst python=2.7 scipy`
       * _Windows:_ `activate catalyst`
       * _Linux or MacOS:_ `source activate catalyst`
-      * `conda install -c statiskit python-dev`
       * `pip install matplotlib`
       * `pip install enigma-catalyst`
 4. Congrats you now have Catalyst Installed. Remember to always activate the environment __(Step 3.)__ in order to run your script
