@@ -1,3 +1,6 @@
+**Oct 20, 2017 Update: The most up-to-date documentation is on new [documentation website](https://enigmampc.github.io/catalyst/).** Some of the contents in this website refer to versions prior to 0.3, and may thus out of date. This wiki is being revisited.
+___
+
 # Welcome to the Catalyst-Docs Wiki!
 This is the community-maintained wiki covering all sorts of information on Enigma's [Catalyst](https://github.com/enigmampc/catalyst), the algorithmic trading library for crypto-assets.
 
