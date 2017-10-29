@@ -35,6 +35,3 @@ This package contains the compiler and set of system headers necessary for produ
 6. Test the installation:
 
    Now that you have installed Catalyst, you can [run your first trading algorithm](Simple-buy-and-hodl-strategy)!
-
-
-Any questions please reach out to @40gomez on Enigma’s slack group.
