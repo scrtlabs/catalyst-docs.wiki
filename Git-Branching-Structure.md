@@ -1,1 +1,1 @@
-All the documentation on this page has been moved to corresponding page on [the documentation website].(https://enigmampc.github.io/catalyst/development-guidelines.html#git-branching-structure)
+All the documentation on this page has been moved to corresponding page on [the documentation website](https://enigmampc.github.io/catalyst/development-guidelines.html#git-branching-structure)
