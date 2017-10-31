@@ -1,5 +1,0 @@
-To get started with Catalyst, you will need to install it in your computer. Like any other piece of software, Catalyst has a number of dependencies (other software on which it depends to run) that you will need to install, as well. We recommend using a software named Conda that will manage all these dependencies for you, and set up the environment needed to get you up and running as easily as possible.
-
-Catalyst is coded using Python as its programming language. Even though there are newer versions (Python 3.5 & 3.6), we recommend installing the latest **Python version 2.7**, as it is the version that the developers use for developing Catalyst, and provides greater compatibility.
-
-With this in mind, follow the instructions to [Install Catalyst on Linux, MacOS and Windows using Conda](Catalyst-Installation-For-Linux,-MacOS,-and-Windows-platforms-(Conda)), and choose Python 2.7 when installing.
