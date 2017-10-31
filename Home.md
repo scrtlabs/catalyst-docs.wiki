@@ -12,9 +12,6 @@ ___
   * [Troubleshooting running trading algos](Simple-buy-and-hodl-strategy#troubleshooting)
 * [Running Catalyst in Jupyter Notebook](Running-Catalyst-in-Jupyter-Notebook)
 
-## Trading Strategies
-You can browse a list of strategies submitted by the community through the [Enigma's web application](https://www.enigma.co/catalyst#/): open an account, learn from others and create your own!
-
 ## Utilities
 * [[Writing algorithm backtest results to a CSV file|Script-to-create-a-CSV-file-with-algorithm-backtest-results]]
 * [[Extracting market data|Script to extract market data (price and volume) from one cryptocurrency]]
