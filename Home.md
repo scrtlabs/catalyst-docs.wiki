@@ -30,15 +30,6 @@ You can browse a list of strategies submitted by the community through the [Enig
 * [[Writing algorithm backtest results to a CSV file|Script-to-create-a-CSV-file-with-algorithm-backtest-results]]
 * [[Extracting market data|Script to extract market data (price and volume) from one cryptocurrency]]
 
-## Resources
-- [Whitepaper](http://www.enigma.co/enigma_catalyst.pdf)
-
-## 3rd Party APIs
-- [Quantopian](https://www.quantopian.com/help)
-- [Zipline](http://www.zipline.io/appendix.html)
-- [Pandas](https://pandas.pydata.org/pandas-docs/stable/api.html)
-- [Numpy](https://docs.scipy.org/doc/numpy/reference/)
-- [Matplotlib](https://matplotlib.org/1.5.3/api/index.html)
 
 ## Disclaimer
 
