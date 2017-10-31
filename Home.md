@@ -2,9 +2,6 @@
 ___
 
 # Welcome to the Catalyst-Docs Wiki!
-This is the community-maintained wiki covering all sorts of information on Enigma's [Catalyst](https://github.com/enigmampc/catalyst), the algorithmic trading library for crypto-assets.
-
-Users signed in with GitHub can edit and add pages using the [browser](https://help.github.com/articles/editing-wiki-pages-via-the-online-interface/) or [locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally).
 
 ## Introduction
 Catalyst is an algorithmic trading library for crypto-assets written in Python. [Read more...](Introduction)
