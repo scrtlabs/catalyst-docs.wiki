@@ -37,7 +37,6 @@ You can browse a list of strategies submitted by the community through the [Enig
 * [[Version Change Log|Version-Change-Log]]
 
 ## Developer Notes
-* [[Git Branching Structure|Git-Branching-Structure]]
 * [[Unit tests|Unit-Tests]]
 * [[Update Poloniex data bundle|Update-Poloniex-data-bundle-for-use-with-Catalyst]]
 
