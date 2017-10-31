@@ -36,9 +36,6 @@ You can browse a list of strategies submitted by the community through the [Enig
 ## Version Change Log
 * [[Version Change Log|Version-Change-Log]]
 
-## Developer Notes
-* [[Update Poloniex data bundle|Update-Poloniex-data-bundle-for-use-with-Catalyst]]
-
 ## Resources
 - [Whitepaper](http://www.enigma.co/enigma_catalyst.pdf)
 
