@@ -17,7 +17,6 @@ Catalyst is an algorithmic trading library for crypto-assets written in Python. 
   * [Virtual Environments](Linux-Mac-OS-Installation#virtual-environments)
   * [Amazon Linux AMI Installation](Linux-Mac-OS-Installation#amazon-linux-ami-installation)
 * [Windows 10 Install](Catalyst-Installation-Instructions-for-Windows-10-Users)
-* [Troubleshooting Installation](Troubleshooting-Installation)
 
 ## Running your first trading algorithm
 * [Simple buy and hold strategy](Simple-buy-and-hodl-strategy)
