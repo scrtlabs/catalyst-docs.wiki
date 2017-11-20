@@ -4,7 +4,6 @@ ___
 # Welcome to the Catalyst-Docs Wiki!
 
 ## Installation
-* [Catalyst Installation for Linux, MacOS and Windows Platforms (Conda Install)](Catalyst-Installation-For-Linux,-MacOS,-and-Windows-platforms-(Conda))
 * [Windows 10 Install](Catalyst-Installation-Instructions-for-Windows-10-Users)
 
 ## Running your first trading algorithm
