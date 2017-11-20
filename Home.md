@@ -6,7 +6,6 @@ ___
 ## Running your first trading algorithm
 * [Simple buy and hold strategy](Simple-buy-and-hodl-strategy)
   * [Troubleshooting running trading algos](Simple-buy-and-hodl-strategy#troubleshooting)
-* [Running Catalyst in Jupyter Notebook](Running-Catalyst-in-Jupyter-Notebook)
 
 ## Utilities
 * [[Writing algorithm backtest results to a CSV file|Script-to-create-a-CSV-file-with-algorithm-backtest-results]]
