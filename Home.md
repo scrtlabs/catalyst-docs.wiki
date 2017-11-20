@@ -3,9 +3,6 @@ ___
 
 # Welcome to the Catalyst-Docs Wiki!
 
-## Installation
-* [Windows 10 Install](Catalyst-Installation-Instructions-for-Windows-10-Users)
-
 ## Running your first trading algorithm
 * [Simple buy and hold strategy](Simple-buy-and-hodl-strategy)
   * [Troubleshooting running trading algos](Simple-buy-and-hodl-strategy#troubleshooting)
