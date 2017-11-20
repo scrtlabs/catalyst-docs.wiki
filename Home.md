@@ -11,12 +11,3 @@ ___
 ## Utilities
 * [[Writing algorithm backtest results to a CSV file|Script-to-create-a-CSV-file-with-algorithm-backtest-results]]
 * [[Extracting market data|Script to extract market data (price and volume) from one cryptocurrency]]
-
-
-## Disclaimer
-
-Keep in mind that this project is still under active development, and is not recommended for production use in its current state. We are deeply committed to improving the overall user experience, reliability, and feature-set offered by Catalyst. If you have any suggestions, feedback, or general improvements regarding any of these topics, please let us know!
-
-Hello World,
-
-The Enigma Team
