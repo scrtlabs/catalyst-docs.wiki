@@ -3,10 +3,6 @@ ___
 
 # Welcome to the Catalyst-Docs Wiki!
 
-## Running your first trading algorithm
-* [Simple buy and hold strategy](Simple-buy-and-hodl-strategy)
-  * [Troubleshooting running trading algos](Simple-buy-and-hodl-strategy#troubleshooting)
-
 ## Utilities
 * [[Writing algorithm backtest results to a CSV file|Script-to-create-a-CSV-file-with-algorithm-backtest-results]]
 * [[Extracting market data|Script to extract market data (price and volume) from one cryptocurrency]]
