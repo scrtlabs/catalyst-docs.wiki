@@ -1,1 +1,1 @@
-Nov 19, 2017 Update: All the content from this wiki has been migrated over to the [Catalyst documentation](https://enigmampc.github.io/catalyst/) website. This wiki is no longer active.
+**Nov 19, 2017 Update: All the content from this wiki has been migrated over to the** [Catalyst documentation](https://enigmampc.github.io/catalyst/) website. This wiki is no longer active.
